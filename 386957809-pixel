@@ -1,0 +1,8 @@
+cd /home/project/new_skill/learning-tracker
+
+# 关联远程仓库（386957809-pixel）
+git remote add origin https://github.com/386957809-pixel/aidawang-reminder.git
+
+# 推送代码
+git branch -M main
+git push -u origin main
